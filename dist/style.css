@@ -1,9 +1,3 @@
-/* Hallmark · shape: app screen · genre: atmospheric · theme: Kiln (deal 2/3, seed dark-engineering-workbench-mechanical-7409·6b43472f·2026-11-02·r0) · redesign: full
- * nav: kept workbench and library · signature: the selected switch seats into its plate · states: selected, assembled, exploded, playing, saved, empty · kiln: ember / graphite bench
- * axes: dark/system-sans/warm · posture: restrained · v2.0.0 */
-/* Hallmark · pre-emit critique: P4 H5 E4 S5 R4 V4 · weakest: hierarchy on a phone; pin the live board above the parts list. */
-/* Hallmark · finish-review: subagent · 2 findings · 2 resolved; 320 × 568 touch playback stays on screen, help button and dialog have accessible names. */
-/* Hallmark · reworded "键盘组装工坊." to "键盘组装工坊" · the punctuation was a coloured decoration, not part of the title. */
 @import url("./tokens.css");
 @import url("./base.css");
 :root{

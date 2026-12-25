@@ -5,3 +5,19 @@ node_modules/
 *.log
 .DS_Store
 Thumbs.db
+
+# Local tools, deployment settings and credentials
+.openai/
+.hallmark/
+.codex/
+.dsh/
+.npmrc
+.netrc
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Original Blender projects and autosaves
+*.blend
+*.blend[0-9]*
