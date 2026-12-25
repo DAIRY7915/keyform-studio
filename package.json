@@ -1,0 +1,12 @@
+{
+  "name": "keyform-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "键构 Keyform：键盘配件选购与交互式三维装配",
+  "scripts": {
+    "start": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

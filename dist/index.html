@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17191a">
+<meta name="description" content="在键构工作台选择键盘零件、旋转三维模型，观看每个部件装配就位。">
+<title>KEYFORM 键构 | 键盘组装工坊</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23e66632'/%3E%3Cpath d='m5 13 11-6 11 6-11 6zm0 5 11 6 11-6' fill='none' stroke='white' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=parts-3d-20261110"><script defer src="plate-model.js?v=1333d9b44a03"></script><script defer src="model.js?v=parts-3d-20261110"></script><script defer src="app.js?v=parts-3d-20261110"></script>
+</head>
+<body>
+<header class="topbar"><div class="header-inner"><a class="brand" href="#" aria-label="KEYFORM 键构首页"><span class="brandmark"><svg viewBox="0 0 40 40" fill="none"><path d="m5 13.5 14.2-7 15.7 7.1-14.8 7.5z" fill="currentColor"/><path d="m5.2 20 15 7.5L35 20M5.2 26.5l15 7.5L35 26.5" stroke="currentColor" stroke-width="3.9" stroke-linejoin="round"/></svg></span><span class="wordmark">KEYFORM</span><small>键构</small></a>
+<nav class="main-nav" aria-label="主导航"><button type="button" id="workNav" class="nav active">组装工坊</button><button type="button" id="libNav" class="nav">方案库</button></nav>
+<button type="button" class="help" id="help" aria-label="操作指南"><i data-i="help"></i><span>操作指南</span></button></div></header>
+<main>
+
+
+<div class="workspace">
+<section class="preview-group" aria-label="键盘预览">
+<section class="spec assembly-bar" aria-labelledby="assemblyTitle"><div class="spec-title"><h2 id="assemblyTitle">装配配置</h2><small id="partCount">0 / 6</small></div><div id="specs" class="specs" aria-label="按装配顺序选择配件"></div><button type="button" id="replay" class="text-btn"><i data-i="play"></i><span>播放组装</span></button></section>
+<div class="stage" id="stage">
+  <div class="stage-head"><div class="stage-name"><span class="viewport-icon"><i data-i="box"></i></span><div><strong id="modelCode">KF-65</strong><span id="modelMeta">65% 配列 / 68 键</span></div></div>
+  <div class="view-toggle" aria-label="预览模式"><button type="button" id="normal" class="selected" aria-pressed="true"><i data-i="box"></i>装配视图</button><button type="button" id="exploded" aria-pressed="false"><i data-i="layers"></i>分解视图</button></div></div>
+  <div id="scene"><p id="emptyStage">在下方选择 PCB，开始组装键盘</p><canvas id="board" tabindex="0" aria-label="三维键盘，拖动或使用方向键绕中心旋转"></canvas></div>
+  <noscript><div class="fallback"><p>启用 JavaScript 即可旋转键盘、选择零件并播放装配动画。</p></div></noscript>
+  <div class="stage-foot"><div class="gesture"><i data-i="mouse"></i><span class="mouse-tip">拖动旋转 · 方向键微调</span><span class="touch-tip">单指拖动旋转</span></div><div class="camera-actions"><button type="button" id="reset" title="重置视角" aria-label="重置视角"><i data-i="reset"></i></button><button type="button" id="full" title="展开预览" aria-label="展开预览"><i data-i="expand"></i></button></div></div><div id="stageStatus" role="status"></div>
+</div>
+
+</section>
+<section class="selection-zone" aria-label="键盘选配" tabindex="0"><section id="partPage" hidden aria-labelledby="partTitle"></section><aside class="config"><div class="section-head"><h1>零件配置</h1><button type="button" id="save" class="primary"><i data-i="save"></i>保存方案</button><span class="category-index" id="categoryIndex">01 / 06</span></div>
+  <div id="tabs" class="tabs" aria-label="零件类别"></div>
+  <div class="specimen"><div class="specimen-copy"><h3 id="sampleName">线性红轴</h3><span id="sampleDetail">顺滑直上直下</span><span id="sampleParam">45 gf</span></div><img id="sampleImage" src="parts/sw-red.webp" alt="" width="288" height="192"></div>
+  <div class="config-body"><div class="category-heading"><h3 id="categoryName">轴体选择</h3><span id="categoryCount" class="count">3 种可选</span></div><div id="options" class="options"></div></div>
+  <div class="config-foot"><i data-i="zap"></i><p id="categoryHelp">选择轴体，查看插入定位板的过程。</p></div>
+</aside></section></div>
+
+
+</main>
+<dialog id="modal" aria-labelledby="dialogTitle"><div class="dialog-inner"><button type="button" id="closeDialog" aria-label="关闭" class="close"><i data-i="x"></i></button><div id="modalContent"></div></div></dialog><div id="toast" role="status"></div>
+</body></html>
